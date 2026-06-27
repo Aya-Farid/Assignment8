@@ -1,0 +1,56 @@
+/*sm*/
+@media screen and (min-width: 640px){
+    .review-container{
+    width: 80%;
+}
+
+.social-icons{
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start;
+
+}
+}
+
+/* md*/
+@media screen and (min-width: 768px){
+.name-container,.email-container {
+    flex-direction: row; 
+    gap: 20px;
+}
+
+
+
+}
+
+/*lg*/
+@media screen and (min-width: 1024px){
+.dropdown-menu{
+    min-width: 65rem;
+    padding:10px;
+    right:50%;
+    transform: translateX(-10%);
+    
+}
+    .review-container{
+    width: 70%;
+}
+
+.social-icons{
+
+    justify-content: flex-end;
+
+}
+}
+
+
+/*XL*/
+@media screen and (min-width: 1280px){
+
+}
+
+
+/* 2 XL*/
+@media screen and (min-width: 1536px){
+    
+}
